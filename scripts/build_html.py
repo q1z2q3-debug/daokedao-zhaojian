@@ -54,6 +54,7 @@ b{font-weight:600}
 table{border-collapse:collapse;width:100%;margin:18px 0 10px;font-size:14px}
 th,td{border:1px solid var(--line);padding:8px 9px;text-align:left;line-height:1.75}
 th{background:var(--paper2);font-weight:600}
+td:first-child,th:first-child{width:78px;white-space:nowrap}
 .an{margin:26px 0 0;padding:18px 22px;background:#F4E9DF;border:1px solid #E3D2C2}
 .an .h{font-size:12px;letter-spacing:.22em;color:var(--red);margin-bottom:8px}
 .an p{font-size:15px;margin-bottom:10px}
