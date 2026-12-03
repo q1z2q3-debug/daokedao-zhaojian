@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you cite this book, please use the metadata below."
+title: "润泽说 道可道之照见"
+abstract: "禅修集大成：以《四十二章经》人命在几间为第一问，以《心经》照见五蕴皆空为纲。"
+authors:
+  - family-names: "乔"
+    given-names: "忠"
+date-released: 2026-12-04
+version: "0.1.0"
+license: CC-BY-NC-SA-4.0

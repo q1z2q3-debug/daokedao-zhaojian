@@ -1,0 +1,27 @@
+# 润泽说 道可道之照见
+
+「禅修集大成」丛书第一部。以《四十二章经》「人命在几间」一问开篇，以《心经》「照见五蕴皆空」为一经之纲，融南传、汉传、藏传三系修法与今人认知科学，通识为主，不作课程。
+
+## 现状
+
+- 卷一 见（进行中）：第一章　生命几何？
+- 正文 2,310 汉字；一书一目。
+
+## 结构
+
+```
+book/src/      各章单文件 HTML（唯一排版源）
+book/          ＊·阅读版.html（构建产物）
+scripts/       build_html.py、manifest.txt
+docs/          Pages 站点（main:/docs）
+```
+
+## 构建
+
+```
+python3 scripts/build_html.py --docs
+```
+
+## 许可
+
+正文 CC BY-NC-SA 4.0；scripts/ MIT。
