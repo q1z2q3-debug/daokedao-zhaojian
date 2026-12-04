@@ -78,6 +78,8 @@ td:first-child,th:first-child{width:78px;white-space:nowrap}
 figure{margin:26px 0 30px;text-align:center}
 figure img{max-width:100%;height:auto;display:block;margin:0 auto;border:1px solid var(--line);background:#FBF8F2}
 figcaption{font-size:12.5px;color:var(--ink2);margin-top:10px;letter-spacing:.04em;line-height:1.9}
+figure.glyph{margin:22px 0 26px}
+figure.glyph img{width:230px;max-width:100%;border:0;background:none}
 .links{font-size:13px;margin:14px 0 18px}
 .links a{color:var(--red);text-decoration:none;border-bottom:1px solid var(--line)}
 .links a:hover{border-bottom-color:var(--red)}
@@ -112,10 +114,12 @@ hr.ruler{border:0;border-top:1px solid var(--line);margin:44px 0 0}
 .page{padding:32px 18px 72px}h1{font-size:20px}table{font-size:13px}
 figure{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-left:-18px;margin-right:-18px;padding:0 18px 4px}
 figure img{width:740px;max-width:none;margin:0}
+figure.glyph{overflow:visible;margin-left:0;margin-right:0;padding:0}
+figure.glyph img{width:230px;max-width:100%;margin:0 auto}
 figure::-webkit-scrollbar{height:3px}
 figure::-webkit-scrollbar-thumb{background:var(--line);border-radius:2px}
 figure figcaption{position:sticky;left:0;width:calc(100vw - 78px);text-align:center}
-figcaption::after{content:"（可横滑看全图）";color:var(--red);font-size:10.5px;letter-spacing:0}
+figure:not(.glyph) figcaption::after{content:"（可横滑看全图）";color:var(--red);font-size:10.5px;letter-spacing:0}
 .cover{padding:56px 24px 44px;gap:34px}}
 """
 
