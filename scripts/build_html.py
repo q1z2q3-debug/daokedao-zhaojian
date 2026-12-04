@@ -60,6 +60,7 @@ h1{font-size:26px;line-height:1.5;margin:14px 0 8px;font-weight:600;letter-spaci
 .sec{margin:46px 0 0;border-top:1px solid var(--line);padding-top:14px}
 .sec .lb{font-size:12px;letter-spacing:.24em;color:var(--red)}
 .sec h2{font-size:18px;margin:6px 0 0;font-weight:600;letter-spacing:.05em}
+.sec h3{font-size:15.5px;margin:30px 0 4px;font-weight:600;letter-spacing:.06em;color:#4A443C}
 p{margin:0 0 15px;text-align:justify}
 em{font-style:normal;background:linear-gradient(transparent 62%,#EBD9CB 62%)}
 b{font-weight:600}
