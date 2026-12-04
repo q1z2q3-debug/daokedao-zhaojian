@@ -7,6 +7,7 @@
 - 卷一 见（进行中）：第一章　生命几何？
 - 前篇《什么是呼吸？》6,563 汉字；十一节＋三层脑附说，含「三层脑：一息穿过三层」；图 `scripts/fig/sancengnao.svg`、`scripts/fig/sanmai.svg`、`scripts/fig/zizhu.svg`、`scripts/fig/sibu.svg`。
 - 卷一第三章《观呼吸》3,001 汉字；十节九关口（所缘·数·随·止·相·盖·支·出·观）；图 `scripts/fig/cap16.svg`、`scripts/fig/cap5.svg`（base64 内嵌）。
+- 卷三第二章《观所》3,793 汉字；十节（问·三·细·变·生·染·药·险·校·手）；图 `sanxiang.svg`、`yao.svg`。
 - 卷三第一章《谁在观》5,443 汉字；十一节（问·辨·退·层·动·息·验·偏·归·校·手）；图 `tuisan.svg`、`nengsuo.svg`（base64 内嵌）。
 - 卷二第一章《我是谁》6,374 汉字；十一节（问·器·**字**·结·逐层·音·空·偏·归·手·结），第三节「三个『我』：自、我、己」为汉字文化增补；图 `docs/assets/cup.png`、`pipe.png`、`sankong.svg`、`ziwoji.svg`、`glyph_zi/wo/ji.svg`（base64 内嵌）。
 
@@ -19,6 +20,7 @@
 | 卷一 | 第三章　观呼吸 | `book/src/第三章-观呼吸.html` |
 | 卷二 | 第一章　我是谁 | `book/src/卷二-我是谁.html` |
 | 卷三 | 第一章　谁在观 | `book/src/卷三-谁在观.html` |
+| 卷三 | 第二章　观所 | `book/src/卷三-第二章-观所.html` |
 - 附录甲《吐纳法详表》2,409 汉字；八法逐条·速查表·红区·二十分钟次第。
 - 第一章《生命几何？》6,912 汉字；十六节；一书一目。
 - 别篇《我是谁》4,652 汉字；十节，另附「器之图说」（两只三维器，杯以容、管以通）与「三层空」图；图见 `scripts/fig/sankong.svg`。

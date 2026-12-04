@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">境·相·义</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="150" y="100" width="520" height="52" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="172" y="134" font-size="15" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">境</text>
+<line x1="206" y1="110" x2="206" y2="142" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="226" y="122" font-size="11.5" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">所对之物</text>
+<text x="226" y="140" font-size="10" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">花在枝上，不问你看不看</text>
+<rect x="150" y="182" width="520" height="52" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="172" y="216" font-size="15" fill="#994433" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">相</text>
+<line x1="206" y1="192" x2="206" y2="224" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="226" y="204" font-size="11.5" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">呈于知者</text>
+<text x="226" y="222" font-size="10" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">色、形、香——识所变的那一份</text>
+<rect x="150" y="264" width="520" height="52" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="172" y="298" font-size="15" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">义</text>
+<line x1="206" y1="274" x2="206" y2="306" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="226" y="286" font-size="11.5" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">所解之名</text>
+<text x="226" y="304" font-size="10" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">「这是玫瑰」——名言加上去</text>
+<line x1="112" y1="108" x2="112" y2="312" stroke="#994433" stroke-width="1.1" marker-end="url(#ah)"/>
+<text x="100" y="116" font-size="9" fill="#9A9186" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">加</text>
+<text x="100" y="310" font-size="9" fill="#9A9186" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">工</text>
+<text x="150" y="338" font-size="11" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">每下一层，多一道手续；物未动，呈于你的已非一份。</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">所观不是物，是物呈于知的那一份</text>
+</svg>
