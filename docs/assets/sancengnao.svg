@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">一息穿三层：脑干造节律、边缘定色彩、皮层给指令</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="70" y="104" width="262" height="44" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="80" y="122" font-size="11.5" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">思维脑</text>
+<text x="80" y="138" font-size="8.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">新皮层</text>
+<text x="148" y="126" font-size="9" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">运动皮层 · 前额叶 · 注意网络</text>
+<line x1="332" y1="126" x2="458" y2="126" stroke="#DCD5C8" stroke-width="0.9"/>
+<line x1="332" y1="126" x2="340" y2="126" stroke="#9A9186" stroke-width="0.8"/>
+<text x="468" y="130" font-size="10" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">给指令与注意　能改</text>
+<rect x="70" y="168" width="262" height="44" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="80" y="186" font-size="11.5" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">情绪脑</text>
+<text x="80" y="202" font-size="8.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">边缘系</text>
+<text x="148" y="190" font-size="9" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">杏仁核 · 岛叶 · 下丘脑</text>
+<line x1="332" y1="190" x2="458" y2="190" stroke="#DCD5C8" stroke-width="0.9"/>
+<line x1="332" y1="190" x2="340" y2="190" stroke="#9A9186" stroke-width="0.8"/>
+<text x="468" y="194" font-size="10" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">定色彩　有受</text>
+<rect x="70" y="232" width="262" height="44" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="80" y="250" font-size="11.5" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">爬行脑</text>
+<text x="80" y="266" font-size="8.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">脑　干</text>
+<text x="148" y="254" font-size="9" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">pre-Bötzinger · 孤束核 · 疑核</text>
+<line x1="332" y1="254" x2="458" y2="254" stroke="#DCD5C8" stroke-width="0.9"/>
+<line x1="332" y1="254" x2="340" y2="254" stroke="#9A9186" stroke-width="0.8"/>
+<text x="468" y="258" font-size="10" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">造节律　自动</text>
+<line x1="196" y1="148" x2="196" y2="168" stroke="#9A9186" stroke-width="0.8" stroke-dasharray="2,2"/>
+<line x1="196" y1="212" x2="196" y2="232" stroke="#9A9186" stroke-width="0.8" stroke-dasharray="2,2"/>
+<line x1="236" y1="148" x2="236" y2="168" stroke="#9A9186" stroke-width="0.8" stroke-dasharray="2,2"/>
+<line x1="236" y1="212" x2="236" y2="232" stroke="#9A9186" stroke-width="0.8" stroke-dasharray="2,2"/>
+<line x1="340" y1="96" x2="340" y2="292" stroke="#994433" stroke-width="1.4"/>
+<path d="M336,292 L340,300 L344,292" fill="#994433" stroke="#994433" stroke-width="0"/>
+<text x="340" y="314" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">一息穿三层</text>
+<text x="70" y="340" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三条通路</text>
+<text x="70" y="358" font-size="9.5" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">皮层 → 延髓 → 膈肌：随意改</text>
+<text x="70" y="376" font-size="9.5" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">延髓 → 迷走 → 心：自主降</text>
+<text x="70" y="394" font-size="9.5" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">脑干 → 岛叶 → 皮层：内感受</text>
+<text x="470" y="356" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三重脑是隐喻，</text>
+<text x="470" y="372" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不是解剖分层；</text>
+<text x="470" y="388" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三层在一张网里。</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">三层不是三台发动机，是一张网；一息穿过三层。</text>
+</svg>
