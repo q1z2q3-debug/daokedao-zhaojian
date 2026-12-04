@@ -1,22 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="220" height="258" viewBox="0 0 220 258">
-<rect x="4" y="4" width="212" height="250" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1"/>
-<rect x="11" y="11" width="198" height="236" fill="none" stroke="#DCD5C8" stroke-width="0.7"/>
-<text x="110.0" y="40" font-size="10" fill="#994433" text-anchor="middle" letter-spacing="3" font-family="Songti SC, Noto Serif CJK SC, serif">我 · 象兵器</text>
-<g stroke="#25211D" fill="none" stroke-linecap="round" stroke-linejoin="round">
-<path d="M110,192 L110,84" stroke-width="4.6" stroke="#7C6D5C"/>
-<path d="M110,192 L110,84" stroke-width="1.6"/>
-<path d="M91,84 L129,84" stroke-width="4.2" stroke="#7C6D5C"/>
-<path d="M91,84 L129,84" stroke-width="1.5"/>
-<path d="M110,84 L110,46" stroke-width="4.4" stroke="#7C6D5C"/>
-<path d="M110,84 L110,46" stroke-width="1.6"/>
-<path d="M91,84 L74,48" stroke-width="4.2" stroke="#7C6D5C"/>
-<path d="M91,84 L74,48" stroke-width="1.5"/>
-<path d="M129,84 L146,48" stroke-width="4.2" stroke="#7C6D5C"/>
-<path d="M129,84 L146,48" stroke-width="1.5"/>
-<path d="M79,68 L92,76" stroke-width="1.2"/><path d="M141,68 L128,76" stroke-width="1.2"/>
-<path d="M102,192 C102,203 118,203 118,192" stroke-width="1.6"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="300" viewBox="0 0 240 300">
+<rect x="4" y="4" width="232" height="292" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1"/>
+<rect x="11" y="11" width="218" height="278" fill="none" stroke="#DCD5C8" stroke-width="0.7"/>
+<text x="120.0" y="36" font-size="10" fill="#994433" text-anchor="middle" letter-spacing="3" font-family="Songti SC, Noto Serif CJK SC, serif">我 · 象兵器</text>
+<g stroke="#25211D" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.1">
+<path d="M131,60 L131,189 L104,195"/>
+<path d="M131,62 L153,55"/>
+<path d="M131,88 L86,88 L86,102"/>
+<path d="M131,112 L82,112 L82,128"/>
+<path d="M131,136 L88,136 L88,150"/>
 </g>
-<text x="150" y="62" font-size="7.6" fill="#994433" font-family="Songti SC, Noto Serif CJK SC, serif">三锋</text>
-<text x="150" y="150" font-size="7.6" fill="#994433" font-family="Songti SC, Noto Serif CJK SC, serif">长柄</text><line x1="34" y1="214" x2="186" y2="214" stroke="#DCD5C8" stroke-width="0.8"/>
-<text x="110.0" y="234" font-size="8.4" fill="#8A8177" text-anchor="middle" font-family="Songti SC, Noto Serif CJK SC, serif">构意示意 · 非拓本摹写</text>
+<text x="80" y="106" font-size="7.6" fill="#994433" text-anchor="end" font-family="Songti SC, Noto Serif CJK SC, serif">三齿</text>
+<text x="166" y="56" font-size="7.6" fill="#994433" font-family="Songti SC, Noto Serif CJK SC, serif">顶钩</text>
+<text x="139" y="172" font-size="7.6" fill="#994433" font-family="Songti SC, Noto Serif CJK SC, serif">柄</text><line x1="34" y1="218" x2="206" y2="218" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="120.0" y="238" font-size="8.4" fill="#994433" text-anchor="middle" font-family="Songti SC, Noto Serif CJK SC, serif">三齿 · 长柄 · 顶钩 · 底镦</text>
+<text x="120.0" y="258" font-size="7.6" fill="#8A8177" text-anchor="middle" font-family="Songti SC, Noto Serif CJK SC, serif">摹自《甲骨文编》我部</text>
 </svg>
