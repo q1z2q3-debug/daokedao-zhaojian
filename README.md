@@ -5,7 +5,8 @@
 ## 现状
 
 - 卷一 见（进行中）：第一章　生命几何？
-- 前篇《什么是呼吸？》6,286 汉字；十一节＋三层脑附说，含「三层脑：一息穿过三层」；图 `scripts/fig/sancengnao.svg`、`scripts/fig/sanmai.svg`。
+- 前篇《什么是呼吸？》6,563 汉字；十一节＋三层脑附说，含「三层脑：一息穿过三层」；图 `scripts/fig/sancengnao.svg`、`scripts/fig/sanmai.svg`、`scripts/fig/zizhu.svg`、`scripts/fig/sibu.svg`。
+- 卷一第二章《观呼吸》3,001 汉字；十节九关口（所缘·数·随·止·相·盖·支·出·观）；图 `scripts/fig/cap16.svg`、`scripts/fig/cap5.svg`（base64 内嵌）。
 - 附录甲《吐纳法详表》2,409 汉字；八法逐条·速查表·红区·二十分钟次第。
 - 第一章《生命几何？》6,912 汉字；十六节；一书一目。
 - 别篇《我是谁》4,652 汉字；十节，另附「器之图说」（两只三维器，杯以容、管以通）与「三层空」图；图见 `scripts/fig/sankong.svg`。
