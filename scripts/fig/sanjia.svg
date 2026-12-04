@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">三家三刀：名、蕴、器</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="60" y="96" width="190" height="214" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.1"/>
+<text x="155" y="140" font-size="26" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">道</text>
+<text x="155" y="158" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">老子·一章</text>
+<line x1="94" y1="168" x2="216" y2="168" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="155" y="188" font-size="8.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">「道可道，非常道；</text>
+<text x="155" y="202" font-size="8.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">名可名，非常名」</text>
+<text x="155" y="232" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">说得出名的我</text>
+<text x="155" y="248" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不是那个我</text>
+<text x="155" y="288" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">刀·名</text>
+<rect x="285" y="96" width="190" height="214" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.1"/>
+<text x="380" y="140" font-size="26" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">佛</text>
+<text x="380" y="158" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">《心经》</text>
+<line x1="319" y1="168" x2="441" y2="168" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="188" font-size="8.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">「照见五蕴皆空，</text>
+<text x="380" y="202" font-size="8.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">度一切苦厄」</text>
+<text x="380" y="232" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">一名之内</text>
+<text x="380" y="248" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">拆作五样假合</text>
+<text x="380" y="288" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">刀·蕴</text>
+<rect x="510" y="96" width="190" height="214" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.1"/>
+<text x="605" y="140" font-size="26" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">儒</text>
+<text x="605" y="158" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">《论语·为政》</text>
+<line x1="544" y1="168" x2="666" y2="168" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="605" y="188" font-size="8.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">「君子不器」</text>
+<text x="605" y="232" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">别把自己铸成</text>
+<text x="605" y="248" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">只有一种用处</text>
+<text x="605" y="288" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">刀·器</text>
+<text x="60" y="340" font-size="9.2" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">横看三家：一横切、一竖拆、一轻放——刀口都朝「实体化的我」</text>
+<line x1="60" y1="358" x2="700" y2="358" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="60" y="384" font-size="9.6" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">民间两句，方向相反：</text>
+<text x="60" y="404" font-size="8.8" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">「昨日种种，皆成今我」——积。（原作「譬如昨日死」，被改成「皆成今我」）</text>
+<text x="60" y="424" font-size="8.8" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">「你就是当下的你」——断。（近禅门「当下」，与「三心不可得」同路）</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">三家都不给答案，只递刀：道破名，佛拆蕴，儒破器。</text>
+</svg>
