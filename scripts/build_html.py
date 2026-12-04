@@ -52,7 +52,7 @@ CSS = """
 :root{--paper:#F7F4EE;--paper2:#F1ECE0;--ink:#25211D;--ink2:#4A443C;--red:#994433;--line:#D6CEBE}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:"Songti SC","Source Han Serif SC","Noto Serif CJK SC","STSong",serif;font-size:17.5px;line-height:2.0}
-.page{max-width:800px;margin:0 auto;padding:56px 34px 110px}
+.page{max-width:800px;margin:0 auto;padding:56px 34px 72px;scroll-margin-top:12px}
 .top{border-bottom:2px solid var(--ink);padding-bottom:20px}
 .series{font-size:12.5px;letter-spacing:.3em;color:var(--red)}
 h1{font-size:26px;line-height:1.5;margin:14px 0 8px;font-weight:600;letter-spacing:.03em}
@@ -94,8 +94,13 @@ td:first-child,th:first-child{width:78px;white-space:nowrap}
 .toc{margin:40px 0 0;border-top:1px solid var(--line);padding-top:18px}
 .toc h2{font-size:18px;margin:0 0 14px}
 .toc li{list-style:none;font-size:15px;line-height:2.1;color:var(--ink)}
+.toc a{color:inherit;text-decoration:none;display:block;padding:2px 0;border-bottom:1px solid transparent}
+.toc a:hover,.toc a:focus{border-bottom-color:var(--line);color:var(--red)}
+.totoc{margin:44px 0 0;padding-top:16px;border-top:1px solid var(--line);text-align:center;font-size:12.5px;letter-spacing:.18em}
+.totoc a{color:var(--ink2);text-decoration:none}
+.totoc a:hover{color:var(--red)}
 .toc .vol{font-size:12.5px;letter-spacing:.2em;color:var(--red);margin:16px 0 6px}
-hr.ruler{border:0;border-top:1px solid var(--line);margin:64px 0 0}
+hr.ruler{border:0;border-top:1px solid var(--line);margin:44px 0 0}
 @media(max-width:660px){.page{padding:32px 18px 80px}h1{font-size:20px}table{font-size:13px}
 .cover{padding:56px 24px 44px;gap:34px}}
 """
@@ -119,15 +124,19 @@ def main():
 
     toc, parts = [], []
     seen = set()
+    n = 0
     for part, title, fn in rows:
+        n += 1
+        cid = 'ch%d' % n
         if part not in seen:
             seen.add(part)
             toc.append('<div class="vol">%s</div>' % part)
-        toc.append('<li>%s</li>' % title)
+        toc.append('<li><a href="#%s"><span class="tn">%s</span></a></li>' % (cid, title))
         body = body_of(os.path.join(SRC, fn))
         body = re.sub(r'<div class="series">[\s\S]*?</div>', '', body)
         body = re.sub(r'<div class="sub">[\s\S]*?</div>', '', body)
-        parts.append('<div class="page">\n<hr class="ruler">\n' + body + '\n</div>')
+        body += '\n<div class="totoc"><a href="#toc">↑ 目　录</a></div>'
+        parts.append('<div class="page" id="%s">\n<hr class="ruler">\n' % cid + body + '\n</div>')
 
     doc = """<!DOCTYPE html>
 <html lang="zh-CN">
@@ -139,7 +148,7 @@ def main():
 </head>
 <body>
 %s
-<div class="page">
+<div class="page" id="toc">
 <div class="toc">
 <h2>目　录</h2>
 %s

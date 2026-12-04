@@ -8,7 +8,7 @@
 :root{--paper:#F7F4EE;--paper2:#F1ECE0;--ink:#25211D;--ink2:#4A443C;--red:#994433;--line:#D6CEBE}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:"Songti SC","Source Han Serif SC","Noto Serif CJK SC","STSong",serif;font-size:17.5px;line-height:2.0}
-.page{max-width:800px;margin:0 auto;padding:56px 34px 110px}
+.page{max-width:800px;margin:0 auto;padding:56px 34px 72px;scroll-margin-top:12px}
 .top{border-bottom:2px solid var(--ink);padding-bottom:20px}
 .series{font-size:12.5px;letter-spacing:.3em;color:var(--red)}
 h1{font-size:26px;line-height:1.5;margin:14px 0 8px;font-weight:600;letter-spacing:.03em}
@@ -50,8 +50,13 @@ td:first-child,th:first-child{width:78px;white-space:nowrap}
 .toc{margin:40px 0 0;border-top:1px solid var(--line);padding-top:18px}
 .toc h2{font-size:18px;margin:0 0 14px}
 .toc li{list-style:none;font-size:15px;line-height:2.1;color:var(--ink)}
+.toc a{color:inherit;text-decoration:none;display:block;padding:2px 0;border-bottom:1px solid transparent}
+.toc a:hover,.toc a:focus{border-bottom-color:var(--line);color:var(--red)}
+.totoc{margin:44px 0 0;padding-top:16px;border-top:1px solid var(--line);text-align:center;font-size:12.5px;letter-spacing:.18em}
+.totoc a{color:var(--ink2);text-decoration:none}
+.totoc a:hover{color:var(--red)}
 .toc .vol{font-size:12.5px;letter-spacing:.2em;color:var(--red);margin:16px 0 6px}
-hr.ruler{border:0;border-top:1px solid var(--line);margin:64px 0 0}
+hr.ruler{border:0;border-top:1px solid var(--line);margin:44px 0 0}
 @media(max-width:660px){.page{padding:32px 18px 80px}h1{font-size:20px}table{font-size:13px}
 .cover{padding:56px 24px 44px;gap:34px}}
 </style>
@@ -83,18 +88,18 @@ hr.ruler{border:0;border-top:1px solid var(--line);margin:64px 0 0}
   <div class="tp-meta">卷一　问·息·定　　卷二　照<br>二〇二六年十二月　初版</div>
 </div>
 
-<div class="page">
+<div class="page" id="toc">
 <div class="toc">
 <h2>目　录</h2>
 <div class="vol">卷一</div>
-<li>第一章　生命几何？</li>
-<li>第二章　什么是呼吸？</li>
-<li>第三章　观呼吸</li>
+<li><a href="#ch1"><span class="tn">第一章　生命几何？</span></a></li>
+<li><a href="#ch2"><span class="tn">第二章　什么是呼吸？</span></a></li>
+<li><a href="#ch3"><span class="tn">第三章　观呼吸</span></a></li>
 <div class="vol">卷二</div>
-<li>第一章　我是谁</li>
+<li><a href="#ch4"><span class="tn">第一章　我是谁</span></a></li>
 </div>
 </div>
-<div class="page">
+<div class="page" id="ch1">
 <hr class="ruler">
 <header class="top">
   
@@ -445,8 +450,9 @@ hr.ruler{border:0;border-top:1px solid var(--line);margin:64px 0 0}
 本书补入者：三尺度之说（命运／习惯／反应）、「前提预支时间」之释、「当下有宽度」之立、「转」须有其所依之桥、「今」「心」「念」三字之释、「念」字四层义积（思／持／觉／注，皆本书归纳）、「一念三千」之引（天台观法）与「呼吸间观三千」之推演（今本义为含、假借为时；心兼器与识；念取「明记不忘」义）、认知密度三量与三量互制、「像素」三类词之说、三转及其判据、六条判据与四条反证，皆为本书义理推演，非原文所有。<br>
 本章不作结论，只立一尺：此后全书凡说「当下」，皆指一息。
 </div>
+<div class="totoc"><a href="#toc">↑ 目　录</a></div>
 </div>
-<div class="page">
+<div class="page" id="ch2">
 <hr class="ruler">
 <div class="top">
 
@@ -778,8 +784,9 @@ hr.ruler{border:0;border-top:1px solid var(--line);margin:64px 0 0}
 </div>
 
 <div class="foot">润泽说 道可道之照见　·　卷一·第二章《什么是呼吸？》　·　二〇二六年十二月<br>下一篇：观呼吸的初禅修行</div>
+<div class="totoc"><a href="#toc">↑ 目　录</a></div>
 </div>
-<div class="page">
+<div class="page" id="ch3">
 <hr class="ruler">
 <header class="top">
 
@@ -956,8 +963,9 @@ hr.ruler{border:0;border-top:1px solid var(--line);margin:64px 0 0}
 </div>
 
 <div class="foot">润泽说 道可道之照见　·　卷一·第三章《观呼吸》　·　二〇二六年十二月<br>所依：大安般守意经 · 中部安般念经 · 清净道论 · 六妙法门</div>
+<div class="totoc"><a href="#toc">↑ 目　录</a></div>
 </div>
-<div class="page">
+<div class="page" id="ch4">
 <hr class="ruler">
 <div class="top">
 
@@ -1212,6 +1220,7 @@ hr.ruler{border:0;border-top:1px solid var(--line);margin:64px 0 0}
 本文所用框架：三才五蕴太极空杯（色为杯底，受想行识为壁）、「佛说A／即非A／是名A」般若范式，皆出本系列《心经通释》；音符与曲之喻，取本系列《人生五大问题》「我是谁」一节。<br>
 本书补入者：五问自检、三条判据、三条反证，为本文所立，非经原文。<br>
 不作结论，只立一问：此后凡说「我」，先问一句——你指的是相续，还是本体？
+<div class="totoc"><a href="#toc">↑ 目　录</a></div>
 </div>
 </body>
 </html>
