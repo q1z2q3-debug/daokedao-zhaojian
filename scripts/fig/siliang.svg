@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">四量图：宽 · 密 · 容 · 稳</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<line x1="118" y1="384" x2="424" y2="384" stroke="#25211D" stroke-width="1"/>
+<line x1="118" y1="384" x2="118" y2="118" stroke="#25211D" stroke-width="1"/>
+<text x="424" y="402" font-size="10" fill="#25211D" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">宽 W　一息 3s → 8s</text>
+<text x="108" y="122" font-size="10" fill="#25211D" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">密 D</text>
+<text x="124" y="104" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">分辨率×保真×吞吐</text>
+<line x1="268" y1="118" x2="268" y2="384" stroke="#DCD5C8" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="118" y1="252" x2="424" y2="252" stroke="#DCD5C8" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="352" y="344" font-size="11" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">散</text>
+<text x="180" y="150" font-size="11" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">窄</text>
+<line x1="124" y1="378" x2="414" y2="128" stroke="#994433" stroke-width="1.4" stroke-dasharray="1 0"/>
+<circle cx="360" cy="322" r="3.2" fill="#7C6D5C"/>
+<text x="366" y="306" font-size="9" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">宽而稀</text>
+<circle cx="222" cy="200" r="3.2" fill="#7C6D5C"/>
+<text x="244" y="170" font-size="9" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">密而狭</text>
+<circle cx="352" cy="196" r="3.2" fill="#994433"/>
+<text x="300" y="106" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">同抬线——宽与密同比升</text>
+<rect x="470" y="118" width="226" height="62" fill="None" stroke="#DCD5C8" stroke-width="1"/>
+<text x="482" y="138" font-size="11" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">宽 W</text>
+<text x="482" y="156" font-size="9.5" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">一息之长短，3–8 秒可调</text>
+<text x="482" y="172" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">验：数息十数不乱</text>
+<rect x="470" y="192" width="226" height="62" fill="None" stroke="#DCD5C8" stroke-width="1"/>
+<text x="482" y="212" font-size="11" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">密 D</text>
+<text x="482" y="230" font-size="9.5" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">分辨·保真·吞吐，三者互制</text>
+<text x="482" y="246" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">验：三息之后还余几层</text>
+<rect x="470" y="266" width="226" height="62" fill="None" stroke="#DCD5C8" stroke-width="1"/>
+<text x="482" y="286" font-size="11" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">容 C = W×D</text>
+<text x="482" y="304" font-size="9.5" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">当念所能容纳并保持之层数</text>
+<text x="482" y="320" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">验：一念能持几层不失</text>
+<rect x="470" y="340" width="226" height="62" fill="None" stroke="#DCD5C8" stroke-width="1"/>
+<text x="482" y="360" font-size="11" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">稳 T</text>
+<text x="482" y="378" font-size="9.5" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三十日内 D 之波动，愈小愈稳</text>
+<text x="482" y="394" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">验：σ，不看一日之高</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">宽而不密则散，密而不宽则窄；容而不稳是偶得，稳而不容是守拙。</text>
+</svg>
