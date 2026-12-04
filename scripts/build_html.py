@@ -74,6 +74,13 @@ td:first-child,th:first-child{width:78px;white-space:nowrap}
 .an{margin:26px 0 0;padding:18px 22px;background:#F4E9DF;border:1px solid #E3D2C2}
 .an .h{font-size:12px;letter-spacing:.22em;color:var(--red);margin-bottom:8px}
 .an p{font-size:15px;margin-bottom:10px}
+
+figure{margin:26px 0 30px;text-align:center}
+figure img{max-width:100%;height:auto;display:block;margin:0 auto;border:1px solid var(--line);background:#FBF8F2}
+figcaption{font-size:12.5px;color:var(--ink2);margin-top:10px;letter-spacing:.04em;line-height:1.9}
+.links{font-size:13px;margin:14px 0 18px}
+.links a{color:var(--red);text-decoration:none;border-bottom:1px solid var(--line)}
+.links a:hover{border-bottom-color:var(--red)}
 .foot{margin-top:32px;padding-top:14px;border-top:1px solid var(--line);font-size:12.5px;color:var(--ink2);line-height:1.9}
 .cover{min-height:100vh;max-width:800px;margin:0 auto;padding:72px 34px 56px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(28px,7vh,64px);text-align:center;page-break-after:always}
 .cv-series{font-size:13px;letter-spacing:.34em;color:var(--red)}
@@ -101,7 +108,14 @@ td:first-child,th:first-child{width:78px;white-space:nowrap}
 .totoc a:hover{color:var(--red)}
 .toc .vol{font-size:12.5px;letter-spacing:.2em;color:var(--red);margin:16px 0 6px}
 hr.ruler{border:0;border-top:1px solid var(--line);margin:44px 0 0}
-@media(max-width:660px){.page{padding:32px 18px 80px}h1{font-size:20px}table{font-size:13px}
+@media(max-width:660px){
+.page{padding:32px 18px 72px}h1{font-size:20px}table{font-size:13px}
+figure{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-left:-18px;margin-right:-18px;padding:0 18px 4px}
+figure img{width:740px;max-width:none;margin:0}
+figure::-webkit-scrollbar{height:3px}
+figure::-webkit-scrollbar-thumb{background:var(--line);border-radius:2px}
+figure figcaption{position:sticky;left:0;width:calc(100vw - 78px);text-align:center}
+figcaption::after{content:"（可横滑看全图）";color:var(--red);font-size:10.5px;letter-spacing:0}
 .cover{padding:56px 24px 44px;gap:34px}}
 """
 
