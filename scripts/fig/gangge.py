@@ -3,22 +3,22 @@ import sys
 sys.path.insert(0, "/home/user/.doubao/agent_mode/workspace/.user_skills/runze-daokedao-yili-fig/scripts")
 from figkit import Fig, P, INK, OCH, BR, LINE, LG
 
-f = Fig("纲格图：六卷十六格", "gangge")
+f = Fig("纲格图：七卷二十一格", "gangge")
 
-cols = [("卷一", "命"), ("卷二", "我"), ("卷三", "观"), ("卷四", "空"), ("卷五", "愿"), ("卷六", "行")]
+cols = [("卷一", "命"), ("卷二", "我"), ("卷三", "观"), ("卷四", "空"), ("卷五", "愿"), ("卷六", "行"), ("卷七", "验")]
 rows = [("见", "看得见"), ("修", "坐上的"), ("行", "日里的"), ("证", "验与歧路")]
-X0, CW, GAP, RH = 96, 92, 9, 68
+X0, CW, GAP, RH = 88, 80, 7, 68
 YC = {"见": 92, "修": 172, "行": 252, "证": 332}
 
 for i, (j, one) in enumerate(cols):
     x = X0 + i * (CW + GAP) + CW / 2
-    f.t(x, 84, j, 11, INK, 'middle', 1)
+    f.t(x, 84, j, 10.5, INK, 'middle', 1)
     f.t(x, 98, one, 9, LG)
 
 for k, gloss in rows:
     y = YC[k]
-    f.t(84, y + 24, k, 12, INK, 'end', 2)
-    f.t(84, y + 40, gloss, 8.5, LG, 'end')
+    f.t(78, y + 24, k, 12, INK, 'end', 2)
+    f.t(78, y + 40, gloss, 8.5, LG, 'end')
 
 def cell(col, row, n, lines, emph=False, dashed=False, mark=None):
     x = X0 + col * (CW + GAP)
@@ -39,10 +39,10 @@ cell(2, "修", "4 章", ["谁在观·观所", "观念·观灭"], emph=True)
 cell(3, "证", "2 章", ["照见五蕴", "空亦复空"])
 cell(3, "行", "1 章", ["度一切苦厄"])
 cell(4, "行", "3 章", ["地藏之度", "「一切」之度·取字"])
-cell(5, "行", "4 章", ["断舍离·八正道", "三学·一日六时"])
-cell(5, "证", "0 章", ["—"], dashed=True, mark="待立")
+cell(5, "行", "4 章", ["断舍离·八正道", "三学·六时"])
+cell(6, "证", "1 章", ["验相"], mark="待补 1")
 
-f.t(100, 418, "横读是卷　纵读是四件事　空格不遮掩", 9, LG, 'start')
+f.t(88, 416, "横读是卷　纵读是四件事　空格不遮掩", 9, LG, 'start')
 
-f.concl("十六格坐满，才是一部书；空格先标出来，才敢称体系")
+f.concl("二十一格坐满，才是一部书；空格先标出来，才敢称体系")
 print(f.save("docs/assets"))
