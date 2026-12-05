@@ -10,6 +10,12 @@
 - **纪律**：改稿只改 md；`book/src/*.html` 不得手改。
 
 
+## 体系三表（v0.24.0 起）
+
+- 总纲章：<https://q1z2q3-debug.github.io/daokedao-zhaojian/gang.html>
+- 三表页：<https://q1z2q3-debug.github.io/daokedao-zhaojian/tixi.html>（名相对照 · 出处总表 · 次第总表）
+- 纲格图 `docs/assets/gangge.svg`（六卷十六格）、次第图 `docs/assets/cidi.svg`（一线九站）。
+
 ## 现状
 
 - 卷一 见（完成）；卷二 我（完成）；卷三 观（完成）；卷四 照（完成）；卷五 愿（进行中）
@@ -32,6 +38,7 @@
 
 | 卷 | 章 | 源文 |
 | --- | --- | --- |
+| 卷首 | 纲：这本书怎么走 | `book/src/卷首-纲.html` |
 | 卷一 | 第一章　生命几何？ | `book/src/第一章-人命在几间.html` |
 | 卷一 | 第二章　什么是呼吸？ | `book/src/第二章-什么是呼吸.html` |
 | 卷一 | 第三章　观呼吸 | `book/src/第三章-观呼吸.html` |
