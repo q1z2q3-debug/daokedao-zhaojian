@@ -3,23 +3,23 @@ sys.path.insert(0,"/home/user/.doubao/agent_mode/workspace/.user_skills/runze-da
 from figkit import Fig,P,INK,OCH,BR,LINE,LG
 
 # 图一 三字与三关
-g=Fig("断·舍·离","duansheli")
-g.t(90,112,"三个字管三个门：进、出、执。",11,BR,'start')
-cols=[("断","入口","不需要的不进来","舍境",LINE,INK),
-      ("舍","出口","多余的流出去","舍人",LINE,INK),
-      ("离","执处","不把「少」当成就","舍见",OCH,OCH)]
+g=Fig("本义与借义","duansheli")
+g.t(90,112,"三个行目，两重读法：上为本义，下为今用。",11,BR,'start')
+cols=[("断","断恶修善","四正勤之首","断不需要的进来",LINE,INK),
+      ("舍","舍着施与","舍心·布施","舍多余的出去",LINE,INK),
+      ("离","出离执取","身离·心离","不把「少」当成就",OCH,OCH)]
 for i,(a,b,c,d,st,col) in enumerate(cols):
-    x=74+i*212; y=170
-    g.rect(x,y,190,112,stroke=st,lw=1.0)
-    g.t(x+95,y+34,a,16,col)
-    g.t(x+95,y+58,b,9,LG)
-    g.t(x+95,y+80,c,8.5,LG)
-    g.t(x+95,y+100,d,8.5,(OCH if i==2 else BR))
-g.t(74,318,"断与舍，都是「事」；离，才是「我的」。",9.5,BR,'start')
-g.t(74,340,"前两字今日可做，第三字做不了假。",9.5,LG,'start')
-g.line(74,366,610,366,color=LINE,lw=.8,dash="4 4")
-g.t(74,392,"故曰：断舍离三字，两字在门口，一字在门上。",9.5,LG,'start')
-g.concl("减物易，减「我的」难")
+    x=74+i*212; y=160
+    g.rect(x,y,190,132,stroke=st,lw=1.0)
+    g.t(x+95,y+36,a,16,col)
+    g.t(x+95,y+62,b,9.5,BR)
+    g.t(x+95,y+82,c,8.5,LG)
+    g.line(x+14,y+96,x+176,y+96,color=LINE,lw=.7,dash="3 3")
+    g.t(x+95,y+116,d,8.5,LG)
+g.t(74,326,"上为重，下为轻；今用不是错，是同一动作缩到了一间屋子。",9.5,BR,'start')
+g.t(74,348,"故评价它，不判其浅，先认其源。",9.5,LG,'start')
+g.t(74,392,"一个字丢了一半，就会把「扔」当成「断」。",9.5,LG,'start')
+g.concl("源正，流缩，可回")
 g.save("docs/assets")
 
 # 图二 反弹与递减
