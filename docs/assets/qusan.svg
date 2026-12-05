@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">取之三态</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="90" y="116" font-size="11" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">一个字，三个动作：见、舍、度。</text>
+<rect x="96" y="176" width="168" height="120" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="1.0"/>
+<text x="180" y="208" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">见</text>
+<text x="180" y="238" font-size="10" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">见取即照</text>
+<text x="180" y="264" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">看见「我的」这一层</text>
+<line x1="272" y1="236" x2="314" y2="236" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<rect x="322" y="176" width="168" height="120" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="1.0"/>
+<text x="406" y="208" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">舍</text>
+<text x="406" y="238" font-size="10" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">舍取非弃事</text>
+<text x="406" y="264" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">松的是「我的」</text>
+<line x1="498" y1="236" x2="540" y2="236" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<rect x="548" y="176" width="168" height="120" fill="#F7F4EE" stroke="#994433" stroke-width="1.1"/>
+<text x="632" y="208" font-size="15" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">度</text>
+<text x="632" y="238" font-size="10" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">取尽苦无依</text>
+<text x="632" y="264" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">非搬苦，是撤取</text>
+<text x="96" y="344" font-size="9" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三态不是三步功，是同一件事的三个说法。</text>
+<text x="96" y="366" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">看见处即舍处，舍尽处即度处。</text>
+<text x="96" y="402" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">反例：见而不舍，是知识；舍而不见，是压抑；度而不见不舍，是慈善。</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">见处即舍处，舍处即度处</text>
+</svg>
