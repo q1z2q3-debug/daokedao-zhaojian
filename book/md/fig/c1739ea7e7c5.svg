@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">三缝图：受想行识，三处接缝</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="96" y="128" width="118" height="54" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="155.0" y="154" font-size="17" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="2">受</text>
+<text x="155.0" y="172" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">苦·乐·舍</text>
+<text x="155.0" y="118" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">先到</text>
+<rect x="254" y="128" width="118" height="54" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="313.0" y="154" font-size="17" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="2">想</text>
+<text x="313.0" y="172" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">取相立名</text>
+<text x="313.0" y="118" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">后到</text>
+<rect x="412" y="128" width="118" height="54" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="471.0" y="154" font-size="17" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="2">行</text>
+<text x="471.0" y="172" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">造作趋避</text>
+<rect x="570" y="128" width="118" height="54" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="629.0" y="154" font-size="17" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="2">识</text>
+<text x="629.0" y="172" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">了别记账</text>
+<line x1="214" y1="155.0" x2="254" y2="155.0" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="225.0" y1="155.0" x2="243.0" y2="155.0" stroke="#F7F4EE" stroke-width="7"/>
+<text x="234.0" y="118" font-size="9.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">一缝</text>
+<line x1="372" y1="155.0" x2="412" y2="155.0" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="383.0" y1="155.0" x2="401.0" y2="155.0" stroke="#F7F4EE" stroke-width="7"/>
+<text x="392.0" y="118" font-size="9.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">二缝</text>
+<line x1="530" y1="155.0" x2="570" y2="155.0" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="541.0" y1="155.0" x2="559.0" y2="155.0" stroke="#F7F4EE" stroke-width="7"/>
+<text x="550.0" y="118" font-size="9.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三缝</text>
+<line x1="246" y1="238" x2="246" y2="190" stroke="#7C6D5C" stroke-width="1.0" marker-end="url(#ah)"/>
+<text x="254" y="256" font-size="9.5" fill="#994433" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">最先可下手：这一缝，换一个字</text>
+<text x="96" y="300" font-size="10" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三针俱全，不过一秒；看不见，不是没有，是从没觉得需要看</text>
+<line x1="96" y1="316" x2="668" y2="316" stroke="#DCD5C8" stroke-width="0.8" stroke-dasharray="2,3"/>
+<text x="96" y="336" font-size="10" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">受是果，不是因——只能知，不能改；名是唯一「有内容、可改」的一针</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">缝不是错，缝得看不见才是问题</text>
+</svg>
