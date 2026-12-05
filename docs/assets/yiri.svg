@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">一日三次</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="60" y="106" font-size="10.5" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">八支排不进日程，只能排进三次回头：晨定标，日守闸，夜回一支。</text>
+<line x1="90" y1="262" x2="680" y2="262" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="90" y1="262" x2="680" y2="262" stroke="#994433" stroke-width="2.2" stroke-dasharray="6 5"/>
+<text x="676" y="250" font-size="8.5" fill="#994433" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">正精进贯穿</text>
+<rect x="120" y="132" width="140" height="96" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.9"/>
+<text x="190" y="152" font-size="12" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">晨</text>
+<text x="190" y="172" font-size="10" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">标尺</text>
+<text x="190" y="196" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">正见一句</text>
+<text x="190" y="212" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">正志一句</text>
+<circle cx="190" cy="262" r="3.2" fill="#994433"/>
+<text x="190" y="292" font-size="8.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">遇事：没有一件专为我</text>
+<text x="190" y="312" font-size="8.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">今日：少伤一个人</text>
+<rect x="330" y="132" width="140" height="96" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.9"/>
+<text x="400" y="152" font-size="12" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">日</text>
+<text x="400" y="172" font-size="10" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三闸</text>
+<text x="400" y="196" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">正语·正业·正命</text>
+<circle cx="400" cy="262" r="3.2" fill="#994433"/>
+<text x="400" y="292" font-size="8.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">真的吗·必要吗·慈吗</text>
+<text x="400" y="312" font-size="8.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">有没有骗·能否当众说清</text>
+<rect x="540" y="132" width="140" height="96" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.9"/>
+<text x="610" y="152" font-size="12" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">夜</text>
+<text x="610" y="172" font-size="10" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">回一支</text>
+<text x="610" y="196" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">正念 或 正定</text>
+<text x="610" y="212" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">十分钟</text>
+<circle cx="610" cy="262" r="3.2" fill="#994433"/>
+<text x="610" y="292" font-size="8.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">跑了，回来</text>
+<text x="610" y="312" font-size="8.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">念与精进，同时练到</text>
+<text x="60" y="348" font-size="9.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">日间三闸最容易被跳过：因为它不占时间，只占一句真话。</text>
+<text x="60" y="392" font-size="9.5" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">晨的两句不是口号，是给一天定标尺；夜要用它量。</text>
+<text x="60" y="414" font-size="9.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">语出前三问，事动手前问一句「这一件里有没有骗」。</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">八支不在座上，在三次回头里</text>
+</svg>

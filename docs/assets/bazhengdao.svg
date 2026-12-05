@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">八支归三学</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="60" y="106" font-size="10.5" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">戒、定、慧三学，八支归位；正见不在队首排队，它在最前面看路。</text>
+<rect x="150" y="130" width="550" height="66" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.9"/>
+<text x="112" y="168" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">慧</text>
+<rect x="166" y="144" width="150" height="38" fill="#F7F4EE" stroke="#994433" stroke-width="1.1"/>
+<text x="241.0" y="169" font-size="11.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">正见</text>
+<rect x="330" y="144" width="150" height="38" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="405.0" y="169" font-size="11.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">正志</text>
+<rect x="150" y="214" width="550" height="66" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.9"/>
+<text x="112" y="252" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">戒</text>
+<rect x="166" y="228" width="130" height="38" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="231.0" y="253" font-size="11.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">正语</text>
+<rect x="310" y="228" width="130" height="38" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="375.0" y="253" font-size="11.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">正业</text>
+<rect x="454" y="228" width="130" height="38" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="519.0" y="253" font-size="11.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">正命</text>
+<rect x="150" y="298" width="550" height="66" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.9"/>
+<text x="112" y="336" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">定</text>
+<rect x="166" y="312" width="150" height="38" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="241.0" y="337" font-size="11.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">正精进</text>
+<rect x="330" y="312" width="150" height="38" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="405.0" y="337" font-size="11.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">正念</text>
+<rect x="494" y="312" width="150" height="38" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="569.0" y="337" font-size="11.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">正定</text>
+<line x1="690" y1="196" x2="690" y2="212" stroke="#7C6D5C" stroke-width="1.0" marker-end="url(#ah)"/>
+<line x1="690" y1="280" x2="690" y2="296" stroke="#7C6D5C" stroke-width="1.0" marker-end="url(#ah)"/>
+<text x="676" y="206" font-size="8.5" fill="#9A9186" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">生</text>
+<text x="676" y="290" font-size="8.5" fill="#9A9186" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">生</text>
+<text x="60" y="386" font-size="9.5" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">修时相生：正见生正志，乃至正念生正定（《中阿含·圣道经》）。</text>
+<text x="60" y="408" font-size="9.5" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">证时一时：八支在一念中俱起——故不可只修一支，废其余七。</text>
+<text x="60" y="430" font-size="9.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">「若见邪见是邪见者，是谓正见」：认得自己的错，才算入门。</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">正见是眼，七支是脚</text>
+</svg>
