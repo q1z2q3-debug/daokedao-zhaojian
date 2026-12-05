@@ -14,7 +14,7 @@
 
 - 总纲章：<https://q1z2q3-debug.github.io/daokedao-zhaojian/gang.html>
 - 三表页：<https://q1z2q3-debug.github.io/daokedao-zhaojian/tixi.html>（名相对照 · 出处总表 · 次第总表）
-- 纲格图 `docs/assets/gangge.svg`（七卷二十二格）、次第图 `docs/assets/cidi.svg`（一线九站）。
+- 纲格图 `docs/assets/gangge.svg`（七卷二十四章）、次第图 `docs/assets/cidi.svg`（一线九站）。
 
 ## 现状
 
@@ -33,7 +33,8 @@
 - 卷一第三章《观呼吸》3,001 汉字；十节九关口（所缘·数·随·止·相·盖·支·出·观）；图 `scripts/fig/cap16.svg`、`scripts/fig/cap5.svg`（base64 内嵌）。
 - 卷三第四章《观灭》5,070 汉字；十一节（问·义·破·存·相·因·无·尽·险·校·手）；含「任持自性，轨生物解」深度解读；图 `fayi.svg`、`shengmie.svg`。
 - 卷三第三章《观念》4,886 汉字；十一节（拆·念·观·合·二·四·来·法·险·校·手）；图 `wuchang.svg`、`niannian.svg`。
-- 卷三第二章《观所》7,388 汉字；十一节（问·三·细·位·变·生·染·药·险·校·手）；图 `sanxiang.svg`、`yao.svg`、`liumen.svg`。第三节为六妙门与十六特胜详解（含六门证相：成相·相似·简别）。
+- 卷三第二章《观所：境、相·义》4,006 汉字；十节（问·三·变·生·染·药·险·校·手·收）；图 `sanxiang.svg`、`yao.svg`。
+- 卷三第三章《六门与十六事》4,931 汉字；九节（门·六门·十六事·对位·合看·证相·险·手·收）；图 `liumen.svg`、`liangti.svg`。
 - 卷三第一章《谁在观》5,443 汉字；十一节（问·辨·退·层·动·息·验·偏·归·校·手）；图 `tuisan.svg`、`nengsuo.svg`（base64 内嵌）。
 - 卷二第一章《我是谁》6,374 汉字；十一节（问·器·**字**·结·逐层·音·空·偏·归·手·结），第三节「三个『我』：自、我、己」为汉字文化增补；图 `docs/assets/cup.png`、`pipe.png`、`sankong.svg`、`ziwoji.svg`、`glyph_zi/wo/ji.svg`（base64 内嵌）。
 
@@ -49,9 +50,10 @@
 | 卷二 | 第二章　五蕴与「我」的缝 | `book/src/卷二-第二章-五蕴与我的缝.html` |
 | 卷二 | 第三章　无我的两难 | `book/src/卷二-第三章-无我的两难.html` |
 | 卷三 | 第一章　谁在观 | `book/src/卷三-谁在观.html` |
-| 卷三 | 第二章　观所 | `book/src/卷三-第二章-观所.html` |
-| 卷三 | 第三章　观念 | `book/src/卷三-第三章-观念.html` |
-| 卷三 | 第四章　观灭 | `book/src/卷三-第四章-观灭.html` |
+| 卷三 | 第二章　观所：境、相、义 | `book/src/卷三-第二章-观所.html` |
+| 卷三 | 第三章　六门与十六事 | `book/src/卷三-第三章-六门与十六事.html` |
+| 卷三 | 第四章　观念 | `book/src/卷三-第四章-观念.html` |
+| 卷三 | 第五章　观灭 | `book/src/卷三-第五章-观灭.html` |
 | 卷四 | 第一章　照见五蕴 | `book/src/卷四-第一章-照见五蕴.html` |
 | 卷四 | 第二章　空亦复空 | `book/src/卷四-第二章-空亦复空.html` |
 | 卷四 | 第三章　度一切苦厄 | `book/src/卷四-第三章-度一切苦厄.html` |

@@ -10,7 +10,7 @@ DOCS = os.path.join(ROOT, "docs")
 NAV = [("gang", "纲"), ("shengming", "生命几何"), ("huxi", "什么是呼吸"),
        ("guanhuxi", "观呼吸"), ("tuna", "吐纳详表"), ("woshi", "我是谁"),
        ("wuyunfeng", "五蕴与缝"), ("liangnan", "无我的两难"), ("sheizai", "谁在"),
-       ("guansuo", "观所"), ("guannian", "观念"), ("guannie", "观灭"),
+       ("guansuo", "观所"), ("liumen", "六门与十六事"), ("guannian", "观念"), ("guannie", "观灭"),
        ("wuyun", "五蕴"), ("kongkong", "空与空"), ("duku", "度一切苦厄"),
        ("dizang", "地藏之度"), ("duyiqie", "「一切」之度"), ("qu", "取字"),
        ("duansheli", "断舍离"), ("bazhengdao", "八正道"), ("sanxue", "三学"),
