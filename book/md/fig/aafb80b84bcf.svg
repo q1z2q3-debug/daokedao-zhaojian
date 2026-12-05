@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">一息两翼：吸与呼、交感与迷走、三脉</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<line x1="64" y1="268" x2="200" y2="268" stroke="#DCD5C8" stroke-width="0.8"/>
+<path d="M70.0,268.0 L72.6,272.4 L75.2,276.8 L77.9,281.0 L80.5,285.0 L83.1,288.7 L85.8,292.0 L88.4,295.0 L91.0,297.4 L93.6,299.4 L96.2,300.8 L98.9,301.7 L101.5,302.0 L104.1,301.7 L106.8,300.8 L109.4,299.4 L112.0,297.4 L114.6,295.0 L117.2,292.0 L119.9,288.7 L122.5,285.0 L125.1,281.0 L127.8,276.8 L130.4,272.4 L133.0,268.0 L135.6,263.6 L138.2,259.2 L140.9,255.0 L143.5,251.0 L146.1,247.3 L148.8,244.0 L151.4,241.0 L154.0,238.6 L156.6,236.6 L159.2,235.2 L161.9,234.3 L164.5,234.0 L167.1,234.3 L169.8,235.2 L172.4,236.6 L175.0,238.6 L177.6,241.0 L180.2,244.0 L182.9,247.3 L185.5,251.0 L188.1,255.0 L190.8,259.2 L193.4,263.6 L196.0,268.0" fill="none" stroke="#7C6D5C" stroke-width="1.6"/>
+<text x="116" y="242" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">吸</text>
+<text x="116" y="228" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">交感偏</text>
+<text x="160" y="314" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">呼</text>
+<text x="160" y="328" font-size="8.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">迷走偏</text>
+<text x="70" y="352" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">同一只把手，扳两套油门</text>
+<path d="M315.0,118.0 L320.4,121.0 L325.6,124.1 L330.3,127.1 L334.3,130.1 L337.5,133.2 L339.7,136.2 L340.9,139.2 L340.9,142.3 L339.7,145.3 L337.5,148.3 L334.3,151.4 L330.3,154.4 L325.6,157.4 L320.4,160.5 L315.0,163.5 L309.6,166.5 L304.4,169.6 L299.7,172.6 L295.7,175.6 L292.5,178.7 L290.3,181.7 L289.1,184.7 L289.1,187.8 L290.3,190.8 L292.5,193.8 L295.7,196.9 L299.7,199.9 L304.4,202.9 L309.6,206.0 L315.0,209.0 L320.4,212.0 L325.6,215.1 L330.3,218.1 L334.3,221.1 L337.5,224.2 L339.7,227.2 L340.9,230.2 L340.9,233.3 L339.7,236.3 L337.5,239.3 L334.3,242.4 L330.3,245.4 L325.6,248.4 L320.4,251.5 L315.0,254.5 L309.6,257.5 L304.4,260.6 L299.7,263.6 L295.7,266.6 L292.5,269.7 L290.3,272.7 L289.1,275.7 L289.1,278.8 L290.3,281.8 L292.5,284.8 L295.7,287.9 L299.7,290.9 L304.4,293.9 L309.6,297.0 L315.0,300.0" fill="none" stroke="#7C6D5C" stroke-width="1.3"/>
+<path d="M315.0,118.0 L309.6,121.0 L304.4,124.1 L299.7,127.1 L295.7,130.1 L292.5,133.2 L290.3,136.2 L289.1,139.2 L289.1,142.3 L290.3,145.3 L292.5,148.3 L295.7,151.4 L299.7,154.4 L304.4,157.4 L309.6,160.5 L315.0,163.5 L320.4,166.5 L325.6,169.6 L330.3,172.6 L334.3,175.6 L337.5,178.7 L339.7,181.7 L340.9,184.7 L340.9,187.8 L339.7,190.8 L337.5,193.8 L334.3,196.9 L330.3,199.9 L325.6,202.9 L320.4,206.0 L315.0,209.0 L309.6,212.0 L304.4,215.1 L299.7,218.1 L295.7,221.1 L292.5,224.2 L290.3,227.2 L289.1,230.2 L289.1,233.3 L290.3,236.3 L292.5,239.3 L295.7,242.4 L299.7,245.4 L304.4,248.4 L309.6,251.5 L315.0,254.5 L320.4,257.5 L325.6,260.6 L330.3,263.6 L334.3,266.6 L337.5,269.7 L339.7,272.7 L340.9,275.7 L340.9,278.8 L339.7,281.8 L337.5,284.8 L334.3,287.9 L330.3,290.9 L325.6,293.9 L320.4,297.0 L315.0,300.0" fill="none" stroke="#9A9186" stroke-width="1.3"/>
+<line x1="315" y1="106" x2="315" y2="312" stroke="#994433" stroke-width="1.2" stroke-dasharray="4,3"/>
+<text x="250" y="196" font-size="9" fill="#7C6D5C" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">ida 左·月·凉</text>
+<text x="382" y="196" font-size="9" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">pingala 右·日·热</text>
+<text x="315" y="330" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">sushumna 中·不偏</text>
+<text x="315" y="344" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不是第三条路</text>
+<text x="470" y="150" font-size="10.5" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">交感</text>
+<text x="540" y="150" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">胸腰段 · 去甲肾上腺素 · 心率升</text>
+<line x1="468" y1="162" x2="712" y2="162" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="470" y="196" font-size="10.5" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">副交感</text>
+<text x="540" y="196" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">迷走 · 乙酰胆碱 · 心率降</text>
+<line x1="468" y1="208" x2="712" y2="208" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="470" y="242" font-size="10.5" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">ida</text>
+<text x="540" y="242" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">左 · 月 · 凉 · 偏静</text>
+<line x1="468" y1="254" x2="712" y2="254" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="470" y="288" font-size="10.5" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">pingala</text>
+<text x="540" y="288" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">右 · 日 · 热 · 偏动</text>
+<line x1="468" y1="300" x2="712" y2="300" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="470" y="334" font-size="10.5" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">sushumna</text>
+<text x="540" y="334" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">中 · 不偏 · 觉</text>
+<line x1="468" y1="346" x2="712" y2="346" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="470" y="380" font-size="10.5" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">本书用</text>
+<text x="540" y="380" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">呼长为先；鼻息作指示，不追中脉</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">呼是迷走的门，吸是交感的门；中脉不是第三条路，是不偏。</text>
+</svg>

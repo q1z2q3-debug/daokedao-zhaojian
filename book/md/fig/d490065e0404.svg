@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">三系一骨</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="90" y="112" font-size="11" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三系各说各的，骨架只有一副。</text>
+<rect x="96" y="150" width="158" height="86" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.9"/>
+<text x="175" y="178" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">南传</text>
+<text x="175" y="200" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">四谛·十六行相</text>
+<text x="175" y="218" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">收于解脱</text>
+<line x1="175" y1="238" x2="175" y2="268" stroke="#DCD5C8" stroke-width="0.8"/>
+<rect x="300" y="150" width="158" height="86" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.9"/>
+<text x="379" y="178" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">汉传</text>
+<text x="379" y="200" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三苦·中道</text>
+<text x="379" y="218" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">收于菩提</text>
+<line x1="379" y1="238" x2="379" y2="268" stroke="#DCD5C8" stroke-width="0.8"/>
+<rect x="504" y="150" width="158" height="86" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.9"/>
+<text x="583" y="178" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">藏传</text>
+<text x="583" y="200" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三苦六苦·道次第</text>
+<text x="583" y="218" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">收于菩提心</text>
+<line x1="583" y1="238" x2="583" y2="268" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="290" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">同 一 副 骨</text>
+<rect x="74" y="316" width="130" height="70" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="1.0"/>
+<text x="139" y="348" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">苦</text>
+<text x="139" y="370" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">如实见</text>
+<line x1="205" y1="351" x2="231" y2="351" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<rect x="234" y="316" width="130" height="70" fill="#F7F4EE" stroke="#994433" stroke-width="1.0"/>
+<text x="299" y="348" font-size="15" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">集</text>
+<text x="299" y="370" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">取与爱</text>
+<line x1="365" y1="351" x2="391" y2="351" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<rect x="394" y="316" width="130" height="70" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="1.0"/>
+<text x="459" y="348" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">灭</text>
+<text x="459" y="370" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">苦有尽</text>
+<line x1="525" y1="351" x2="551" y2="351" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<rect x="554" y="316" width="130" height="70" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="1.0"/>
+<text x="619" y="348" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">道</text>
+<text x="619" y="370" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">戒定慧</text>
+<text x="90" y="414" font-size="9.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">差别不在骨架，在「为谁而度」这一句收口。</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">三系异口，同说一苦</text>
+</svg>
