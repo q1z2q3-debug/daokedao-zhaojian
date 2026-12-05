@@ -34,7 +34,7 @@ def cell(col, row, n, lines, emph=False, dashed=False, mark=None):
         f.t(x + CW / 2, y + 60, mark, 8.5, BR)
 
 cell(0, "见", "3 章", ["生命几何", "呼吸·观呼吸"])
-cell(1, "见", "1 章", ["我是谁"], False, False, "待补 2")
+cell(1, "见", "2 章", ["我是谁", "五蕴与缝"], False, False, "待补 1")
 cell(2, "修", "4 章", ["谁在观·观所", "观念·观灭"], emph=True)
 cell(3, "证", "2 章", ["照见五蕴", "空亦复空"])
 cell(3, "行", "1 章", ["度一切苦厄"])
