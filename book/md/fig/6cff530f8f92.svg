@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">纲格图：七卷二十二格</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="128.0" y="84" font-size="10.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">卷一</text>
+<text x="128.0" y="98" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">命</text>
+<text x="215.0" y="84" font-size="10.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">卷二</text>
+<text x="215.0" y="98" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">我</text>
+<text x="302.0" y="84" font-size="10.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">卷三</text>
+<text x="302.0" y="98" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">观</text>
+<text x="389.0" y="84" font-size="10.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">卷四</text>
+<text x="389.0" y="98" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">空</text>
+<text x="476.0" y="84" font-size="10.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">卷五</text>
+<text x="476.0" y="98" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">愿</text>
+<text x="563.0" y="84" font-size="10.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">卷六</text>
+<text x="563.0" y="98" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">行</text>
+<text x="650.0" y="84" font-size="10.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">卷七</text>
+<text x="650.0" y="98" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">验</text>
+<text x="78" y="116" font-size="12" fill="#25211D" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="2">见</text>
+<text x="78" y="132" font-size="8.5" fill="#9A9186" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">看得见</text>
+<text x="78" y="196" font-size="12" fill="#25211D" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="2">修</text>
+<text x="78" y="212" font-size="8.5" fill="#9A9186" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">坐上的</text>
+<text x="78" y="276" font-size="12" fill="#25211D" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="2">行</text>
+<text x="78" y="292" font-size="8.5" fill="#9A9186" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">日里的</text>
+<text x="78" y="356" font-size="12" fill="#25211D" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="2">证</text>
+<text x="78" y="372" font-size="8.5" fill="#9A9186" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">验与歧路</text>
+<rect x="88" y="92" width="80" height="68" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="128.0" y="112" font-size="10.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">3 章</text>
+<text x="128.0" y="127" font-size="8.3" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">生命几何</text>
+<text x="128.0" y="139" font-size="8.3" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">呼吸·观呼吸</text>
+<rect x="175" y="92" width="80" height="68" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="215.0" y="112" font-size="10.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">3 章</text>
+<text x="215.0" y="127" font-size="8.3" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">我是谁</text>
+<text x="215.0" y="139" font-size="8.3" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">五蕴与缝</text>
+<text x="215.0" y="151" font-size="8.3" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">无我的两难</text>
+<rect x="262" y="172" width="80" height="68" fill="#F7F4EE" stroke="#994433" stroke-width="1.2"/>
+<text x="302.0" y="192" font-size="10.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">4 章</text>
+<text x="302.0" y="207" font-size="8.3" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">谁在观·观所</text>
+<text x="302.0" y="219" font-size="8.3" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">观念·观灭</text>
+<rect x="349" y="332" width="80" height="68" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="389.0" y="352" font-size="10.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">2 章</text>
+<text x="389.0" y="367" font-size="8.3" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">照见五蕴</text>
+<text x="389.0" y="379" font-size="8.3" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">空亦复空</text>
+<rect x="349" y="252" width="80" height="68" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="389.0" y="272" font-size="10.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">1 章</text>
+<text x="389.0" y="287" font-size="8.3" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">度一切苦厄</text>
+<rect x="436" y="252" width="80" height="68" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="476.0" y="272" font-size="10.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">3 章</text>
+<text x="476.0" y="287" font-size="8.3" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">地藏之度</text>
+<text x="476.0" y="299" font-size="8.3" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">「一切」之度·取字</text>
+<rect x="523" y="252" width="80" height="68" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="563.0" y="272" font-size="10.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">4 章</text>
+<text x="563.0" y="287" font-size="8.3" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">断舍离·八正道</text>
+<text x="563.0" y="299" font-size="8.3" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三学·六时</text>
+<rect x="610" y="332" width="80" height="68" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="650.0" y="352" font-size="10.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">2 章</text>
+<text x="650.0" y="367" font-size="8.3" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">验相·歧路</text>
+<text x="88" y="416" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">横读是卷　纵读是四件事　空格不遮掩</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">二十二格坐满，七卷齐了；再开新卷，先看这一张</text>
+</svg>

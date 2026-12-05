@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">止观病四层：身调・息缓・心明・见正</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="88" y="98" width="52" height="66" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="114" y="128" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">身</text>
+<text x="114" y="148" font-size="7.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">层一</text>
+<rect x="148" y="98" width="258" height="66" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="4,3"/>
+<text x="160" y="128" font-size="9" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">胀气・头紧・失眠・心悸</text>
+<rect x="414" y="98" width="250" height="66" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="4,3"/>
+<text x="426" y="128" font-size="8.8" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">治｜减时・松肩・饭后一小时</text>
+<line x1="400" y1="131" x2="410" y2="131" stroke="#7C6D5C" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="88" y="174" width="52" height="66" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="114" y="204" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">息</text>
+<text x="114" y="224" font-size="7.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">层二</text>
+<rect x="148" y="174" width="258" height="66" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="4,3"/>
+<text x="160" y="204" font-size="9" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">憋气・气短・胸闷发晕</text>
+<rect x="414" y="174" width="250" height="66" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="4,3"/>
+<text x="426" y="204" font-size="8.8" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">治｜不加压，改自然呼吸</text>
+<line x1="400" y1="207" x2="410" y2="207" stroke="#7C6D5C" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="88" y="250" width="52" height="66" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="114" y="280" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">心</text>
+<text x="114" y="300" font-size="7.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">层三</text>
+<rect x="148" y="250" width="258" height="66" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="4,3"/>
+<text x="160" y="280" font-size="9" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">沉・掉・空落・燥</text>
+<rect x="414" y="250" width="250" height="66" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="4,3"/>
+<text x="426" y="280" font-size="8.8" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">治｜四种四治，不可一法治四</text>
+<line x1="400" y1="283" x2="410" y2="283" stroke="#7C6D5C" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="88" y="326" width="52" height="66" fill="#F7F4EE" stroke="#994433" stroke-width="1.1"/>
+<text x="114" y="356" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">见</text>
+<text x="114" y="376" font-size="7.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">层四</text>
+<rect x="148" y="326" width="258" height="66" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="4,3"/>
+<text x="160" y="356" font-size="9" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">增上慢・未得谓得・以凡滥圣</text>
+<rect x="414" y="326" width="250" height="66" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="4,3"/>
+<text x="426" y="356" font-size="8.8" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">治｜须人来指，自看不出</text>
+<line x1="400" y1="359" x2="410" y2="359" stroke="#7C6D5C" stroke-width="1.0" marker-end="url(#ah)"/>
+<text x="88" y="408" font-size="9.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">四层任一层拖过两周，都该停下来看看</text>
+<text x="88" y="428" font-size="9" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">红线：胸闷胸痛心悸・失眠逾两周・持续低落或自伤念头 → 先就医</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">身能调、息能缓、心能明，见只能靠人指</text>
+</svg>

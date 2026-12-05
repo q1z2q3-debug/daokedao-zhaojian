@@ -3,7 +3,7 @@ import sys
 sys.path.insert(0, "/home/user/.doubao/agent_mode/workspace/.user_skills/runze-daokedao-yili-fig/scripts")
 from figkit import Fig, P, INK, OCH, BR, LINE, LG
 
-f = Fig("纲格图：七卷二十一格", "gangge")
+f = Fig("纲格图：七卷二十二格", "gangge")
 
 cols = [("卷一", "命"), ("卷二", "我"), ("卷三", "观"), ("卷四", "空"), ("卷五", "愿"), ("卷六", "行"), ("卷七", "验")]
 rows = [("见", "看得见"), ("修", "坐上的"), ("行", "日里的"), ("证", "验与歧路")]
@@ -40,9 +40,9 @@ cell(3, "证", "2 章", ["照见五蕴", "空亦复空"])
 cell(3, "行", "1 章", ["度一切苦厄"])
 cell(4, "行", "3 章", ["地藏之度", "「一切」之度·取字"])
 cell(5, "行", "4 章", ["断舍离·八正道", "三学·六时"])
-cell(6, "证", "1 章", ["验相"], mark="待补 1")
+cell(6, "证", "2 章", ["验相·歧路"])
 
 f.t(88, 416, "横读是卷　纵读是四件事　空格不遮掩", 9, LG, 'start')
 
-f.concl("二十一格坐满，才是一部书；空格先标出来，才敢称体系")
+f.concl("二十二格坐满，七卷齐了；再开新卷，先看这一张")
 print(f.save("docs/assets"))

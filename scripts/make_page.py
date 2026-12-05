@@ -14,7 +14,7 @@ NAV = [("gang", "纲"), ("shengming", "生命几何"), ("huxi", "什么是呼吸
        ("wuyun", "五蕴"), ("kongkong", "空与空"), ("duku", "度一切苦厄"),
        ("dizang", "地藏之度"), ("duyiqie", "「一切」之度"), ("qu", "取字"),
        ("duansheli", "断舍离"), ("bazhengdao", "八正道"), ("sanxue", "三学"),
-       ("liushi", "一日六时"), ("yanxiang", "验相"), ("tixi", "体系表"),
+       ("liushi", "一日六时"), ("yanxiang", "验相"), ("qilu", "歧路与止观病"), ("tixi", "体系表"),
        ("siliang", "四量")]
 
 def navline(active):
