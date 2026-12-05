@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">五蕴与五执</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="96" y="96" width="560" height="48" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="120" y="127" font-size="15" fill="#994433" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">色</text>
+<line x1="150" y1="104" x2="150" y2="136" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="168" y="117" font-size="10.5" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">变碍为义：四大与所造</text>
+<text x="168" y="135" font-size="9.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">执身为我</text>
+<text x="604" y="127" font-size="10.5" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">身非我</text>
+<rect x="96" y="162" width="560" height="48" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="120" y="193" font-size="15" fill="#994433" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">受</text>
+<line x1="150" y1="170" x2="150" y2="202" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="168" y="183" font-size="10.5" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">领纳为义：苦、乐、舍</text>
+<text x="168" y="201" font-size="9.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">执受为我</text>
+<text x="604" y="193" font-size="10.5" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">受非我</text>
+<rect x="96" y="228" width="560" height="48" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="120" y="259" font-size="15" fill="#994433" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">想</text>
+<line x1="150" y1="236" x2="150" y2="268" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="168" y="249" font-size="10.5" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">取像为义：取相立名</text>
+<text x="168" y="267" font-size="9.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">执见为我</text>
+<text x="604" y="259" font-size="10.5" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">见非我</text>
+<rect x="96" y="294" width="560" height="48" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="120" y="325" font-size="15" fill="#994433" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">行</text>
+<line x1="150" y1="302" x2="150" y2="334" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="168" y="315" font-size="10.5" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">造作为义：迁流造作</text>
+<text x="168" y="333" font-size="9.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">执所为为我</text>
+<text x="604" y="325" font-size="10.5" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">行非我</text>
+<rect x="96" y="360" width="560" height="48" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="120" y="391" font-size="15" fill="#994433" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">识</text>
+<line x1="150" y1="368" x2="150" y2="400" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="168" y="381" font-size="10.5" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">了别为义：分别境相</text>
+<text x="168" y="399" font-size="9.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">执心为我</text>
+<text x="604" y="391" font-size="10.5" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">心非我</text>
+<text x="96" y="422" font-size="11" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">五处一一推求，皆无「我」可得；非破蕴，是破执。</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">五蕴皆空：不是蕴没有了，是我没有了</text>
+</svg>
