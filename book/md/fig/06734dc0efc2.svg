@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">两难图：常见、断见，与不即不离</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="80" y="110" width="190" height="96" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="175" y="136" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="2">常见</text>
+<text x="175" y="158" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">留一个不变的主体</text>
+<text x="175" y="176" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">真我·本我·觉性</text>
+<text x="175" y="196" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">病：修行变成养我</text>
+<rect x="490" y="110" width="190" height="96" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="585" y="136" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="2">断见</text>
+<text x="585" y="158" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">一切无常，索性说没有</text>
+<text x="585" y="176" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">无我·无因果·无责任</text>
+<text x="585" y="196" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">病：修行一并取消</text>
+<line x1="380" y1="96" x2="380" y2="300" stroke="#994433" stroke-width="1.4"/>
+<text x="380" y="90" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="2">不一不异</text>
+<text x="380" y="316" font-size="10" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">中道</text>
+<rect x="250" y="348" width="120" height="44" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="310" y="368" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">车喻</text>
+<text x="310" y="384" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">破「即」</text>
+<line x1="310" y1="344" x2="340" y2="300" stroke="#7C6D5C" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="420" y="348" width="120" height="44" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="480" y="368" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">火喻</text>
+<text x="480" y="384" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">破「异」</text>
+<line x1="480" y1="344" x2="420" y2="300" stroke="#7C6D5C" stroke-width="1.0" marker-end="url(#ah)"/>
+<text x="96" y="236" font-size="9.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">两问皆默然：不是不知道，是两答皆错</text>
+<text x="96" y="256" font-size="9.5" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">问题预设了「我」是一样东西；它本来不是东西</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">无我拆的是主人，不是账本；没有主人，账照记</text>
+</svg>
