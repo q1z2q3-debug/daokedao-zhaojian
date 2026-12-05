@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">断与接图：三处常见断，一条补法</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="96" y="110" width="210" height="62" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="4,3"/>
+<text x="106" y="132" font-size="11" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">晨起破</text>
+<text x="106" y="150" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">第一念给了手机</text>
+<text x="106" y="166" font-size="8.5" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">→ 下一次起身：坐三息</text>
+<line x1="312" y1="141" x2="400" y2="210" stroke="#7C6D5C" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="96" y="190" width="210" height="62" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="4,3"/>
+<text x="106" y="212" font-size="11" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">食破</text>
+<text x="106" y="230" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">忙到没吃好</text>
+<text x="106" y="246" font-size="8.5" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">→ 下一餐第一口：停一下</text>
+<line x1="312" y1="221" x2="400" y2="210" stroke="#7C6D5C" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="96" y="270" width="210" height="62" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="4,3"/>
+<text x="106" y="292" font-size="11" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">眠破</text>
+<text x="106" y="310" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">刷屏到十二点</text>
+<text x="106" y="326" font-size="8.5" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">→ 躺下：知息十次</text>
+<line x1="312" y1="301" x2="400" y2="210" stroke="#7C6D5C" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="404" y="128" width="240" height="140" fill="#F7F4EE" stroke="#994433" stroke-width="1.2"/>
+<text x="524" y="158" font-size="12" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="2">补法只一条</text>
+<text x="524" y="186" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">回到当下这一门</text>
+<text x="524" y="214" font-size="9.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不等明天</text>
+<text x="524" y="232" font-size="9.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不补昨天</text>
+<text x="524" y="250" font-size="9.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">六门随时可再进</text>
+<text x="96" y="356" font-size="9.5" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">「全或无」是修行里最普遍的一种自伤：做不到全部，就等于没做</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">断了接上，比不断更算功夫</text>
+</svg>
