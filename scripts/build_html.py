@@ -44,7 +44,7 @@ COVER = """<div class="cover">
   <div class="tp-title">照　见</div>
   <div class="tp-rule"></div>
   <div class="tp-motto">一息之内　照见五蕴</div>
-  <div class="tp-meta">卷首　纲　　卷一　命　　卷二　我<br>卷三　观　　卷四　空　　卷五　愿<br>卷六　行　　卷七　验<br>二〇二六年十二月　初版</div>
+  <div class="tp-meta">卷首　纲　　卷一　命　　卷二　我<br>卷三　观　　卷四　照　　卷五　愿<br>卷六　行　　卷七　验<br>二〇二六年十二月　初版</div>
 </div>
 """ % SUB
 
