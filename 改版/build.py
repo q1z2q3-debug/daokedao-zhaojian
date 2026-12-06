@@ -12,6 +12,13 @@ ORDER = [
     ("09-行二-看见它自己散.md", "行二　看见它自己散"),
     ("10-行二-散也不执.md", "行二　散也不执"),
     ("11-附录-念字三层.md", "附录　「念」字三层"),
+    ("12-行三-从自己身上挪开一步.md", "行三　从自己身上挪开一步"),
+    ("13-行三-这一步不肯只为自己.md", "行三　这一步不肯只为自己"),
+    ("14-行三-把它排进今天.md", "行三　把它排进今天"),
+    ("15-一出-何者是过路风景.md", "一出　何者是过路风景"),
+    ("16-一出-走岔了怎么回来.md", "一出　走岔了怎么回来"),
+    ("17-一出-回头.md", "一出　回头"),
+    ("18-附录-凡例与出处.md", "附录　凡例与出处"),
 ]
 def inline(s):
     s = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', s)
@@ -72,7 +79,7 @@ b{font-weight:700;color:#1f1b17}
 .toc div{border-bottom:1px dotted #e0d7c8}
 '''
 def main():
-    parts=['<div class="cover"><div class="t">润泽说　道可道之照见</div><div class="s">读本样张 · 一进 · 行一 · v1.0.0-alpha5</div></div>']
+    parts=['<div class="cover"><div class="t">润泽说　道可道之照见</div><div class="s">读本样张 · 一进 · 行一 · v1.0.0-beta1</div></div>']
     parts.append('<div class="toc">' + ''.join('<div>%s</div>' % n for _, n in ORDER) + '</div>')
     total=0
     for f, _ in ORDER:
