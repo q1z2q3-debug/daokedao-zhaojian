@@ -8,6 +8,10 @@ ORDER = [
     ("05-行一-跟着走.md", "行一　跟着走"),
     ("06-行一-站住.md", "行一　站住"),
     ("07-附录-坐法问答.md", "附录　坐法问答"),
+    ("08-行二-站住之后回头看.md", "行二　站住之后回头看"),
+    ("09-行二-看见它自己散.md", "行二　看见它自己散"),
+    ("10-行二-散也不执.md", "行二　散也不执"),
+    ("11-附录-念字三层.md", "附录　「念」字三层"),
 ]
 def inline(s):
     s = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', s)
@@ -68,7 +72,7 @@ b{font-weight:700;color:#1f1b17}
 .toc div{border-bottom:1px dotted #e0d7c8}
 '''
 def main():
-    parts=['<div class="cover"><div class="t">润泽说　道可道之照见</div><div class="s">读本样张 · 一进 · 行一 · v1.0.0-alpha4</div></div>']
+    parts=['<div class="cover"><div class="t">润泽说　道可道之照见</div><div class="s">读本样张 · 一进 · 行一 · v1.0.0-alpha5</div></div>']
     parts.append('<div class="toc">' + ''.join('<div>%s</div>' % n for _, n in ORDER) + '</div>')
     total=0
     for f, _ in ORDER:
